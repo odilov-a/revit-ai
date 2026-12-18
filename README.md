@@ -6,8 +6,10 @@ kompyuterning o‘zida tahlil qilinadi; ish vaqtida internet kerak emas.
 
 ## Yuklab olish
 
-**[Oxirgi versiyani yuklab olish](https://github.com/odilov-a/revit-ai/releases)** — reliz sahifasidan
-`RevitAI-Setup-<versiya>.exe` faylini yuklab oling.
+### ⬇️ [RevitAI-Setup-0.2.0.exe ni yuklab olish](https://github.com/odilov-a/revit-ai/releases/download/v0.2.0/RevitAI-Setup-0.2.0.exe) (141 MB)
+
+Shu bitta fayl yetarli: uni yuklab oling va ikki marta bosing (pastdagi «O‘rnatish» bo‘limi). Qolgan fayllar va
+keyingi versiyalar — [Releases](https://github.com/odilov-a/revit-ai/releases) sahifasida.
 
 | Fayl | Nima uchun |
 |---|---|
