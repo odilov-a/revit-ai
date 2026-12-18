@@ -6,7 +6,7 @@ kompyuterning o‘zida tahlil qilinadi; ish vaqtida internet kerak emas.
 
 ## Yuklab olish
 
-**[Oxirgi versiyani yuklab olish](https://github.com/odilov-a/revit-ai/releases/latest)** — reliz sahifasidan
+**[Oxirgi versiyani yuklab olish](https://github.com/odilov-a/revit-ai/releases)** — reliz sahifasidan
 `RevitAI-Setup-<versiya>.exe` faylini yuklab oling.
 
 | Fayl | Nima uchun |
