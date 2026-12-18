@@ -1,0 +1,65 @@
+Revit AI
+Copyright (C) 2026 Akbar Odilov
+
+Revit AI - the Revit add-in (the RevitAI.*.dll assemblies and their .addin manifests), the local analysis
+engine (RevitAI.Engine), the installer (RevitAI-<version>.msi, RevitAI-Setup-<version>.exe) and the rest of
+this product's own source code - is free software: you can redistribute it and/or modify it under the terms
+of the GNU Affero General Public License as published by the Free Software Foundation, version 3 of the
+License.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the
+implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Affero General Public
+License for more details.
+
+You should have received a copy of the GNU Affero General Public License along with this program, in the
+file AGPL-3.0.txt. If not, see <https://www.gnu.org/licenses/>.
+
+
+Source code
+
+The complete corresponding source of every version is delivered with it: revitai-engine-source-<version>.zip
+(the file keeps its old name and holds the add-in as well as the engine), in the source folder of the test
+kit and next to RevitAI-Setup-<version>.exe among the files of the release. Its SHA-256 is in the .sha256
+file next to it. WRITTEN-OFFER.txt says what the archive holds and how to obtain the source if your copy is
+lost; README-SOURCE.txt inside the archive says how to build Revit AI from it.
+
+Third-party components
+
+Revit AI contains third-party components (among them PyMuPDF with MuPDF, CPython, GEOS and the .NET
+packages of the add-in). They keep their own licences: THIRD-PARTY-NOTICES.txt lists each one with its
+licence text.
+
+Not part of Revit AI
+
+Autodesk Revit and its API assemblies, the Microsoft Visual C++ runtime (RevitAI-Setup-<version>.exe
+installs Microsoft's own package of it, under Microsoft's licence) and the ODA File Converter are not part of
+Revit AI and are not covered by this licence.
+
+Use over a network
+
+If you modify Revit AI and let other people use the modified version over a computer network (for example
+the analysis backend run as a server), section 13 of the AGPL-3.0 requires you to offer them its source.
+
+
+O‘ZBEKCHA QISQACHA (ma’lumot uchun; kuchga ega matn - yuqoridagi inglizcha matn va AGPL-3.0.txt)
+-----------------------------------------------------------------------------------------------
+
+Revit AI (Revit plagini, lokal tahlil moduli va o‘rnatuvchi) - erkin dastur. Mualliflik huquqi:
+(C) 2026 Akbar Odilov. U GNU Affero General Public License 3-versiyasi (AGPL-3.0) shartlari asosida
+beriladi: uni ishlatish, o‘rganish, o‘zgartirish va shu litsenziya shartlari bilan tarqatish mumkin.
+Dastur HECH QANDAY KAFOLATSIZ beriladi. Har bir versiyaning to‘liq manba kodi u bilan birga beriladi
+(revitai-engine-source-<versiya>.zip). Uchinchi tomon komponentlari o‘z litsenziyalarida qoladi
+(THIRD-PARTY-NOTICES.txt). Autodesk Revit, Microsoft Visual C++ runtime va ODA File Converter Revit AI
+tarkibiga kirmaydi.
+
+
+КРАТКО ПО-РУССКИ (для сведения; юридическую силу имеют английский текст выше и AGPL-3.0.txt)
+--------------------------------------------------------------------------------------------
+
+Revit AI (плагин Revit, локальный модуль анализа и установщик) - свободная программа. Авторские права:
+(C) 2026 Akbar Odilov. Она распространяется на условиях GNU Affero General Public License версии 3
+(AGPL-3.0): её можно использовать, изучать, изменять и распространять на условиях этой лицензии. Программа
+предоставляется БЕЗ КАКИХ-ЛИБО ГАРАНТИЙ. Полный исходный код каждой версии передаётся вместе с ней
+(revitai-engine-source-<версия>.zip). Сторонние компоненты сохраняют свои лицензии
+(THIRD-PARTY-NOTICES.txt). Autodesk Revit, среда выполнения Microsoft Visual C++ и ODA File Converter не
+входят в состав Revit AI.
